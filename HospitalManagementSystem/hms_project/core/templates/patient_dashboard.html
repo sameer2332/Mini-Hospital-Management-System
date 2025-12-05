@@ -1,0 +1,15 @@
+<h2>Patient Dashboard</h2>
+
+{% for doctor, slots in data %}
+    <h3>Dr. {{ doctor.user.username }}</h3>
+
+    <ul>
+        {% for s in slots %}
+            <li>
+                {{ s.date }} - {{ s.start_time }} to {{ s.end_time }}
+                <a href="/book/{{ s.id }}/">Book</a>
+            </li>
+        {% endfor %}
+    </ul>
+
+{% endfor %}

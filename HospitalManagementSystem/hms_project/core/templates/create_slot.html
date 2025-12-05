@@ -1,0 +1,19 @@
+<h2>Create Availability Slot</h2>
+
+<form method="post">
+    {% csrf_token %}
+    
+    <label>Date:</label>
+    <input type="date" name="date"><br><br>
+
+    <label>Start Time:</label>
+    <input type="time" name="start"><br><br>
+
+    <label>End Time:</label>
+    <input type="time" name="end"><br><br>
+
+    <button type="submit">Create Slot</button>
+</form>
+
+<br>
+<a href="/doctor/dashboard/">Back to Dashboard</a>

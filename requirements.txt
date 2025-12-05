@@ -1,0 +1,7 @@
+Django>=4.2
+psycopg2-binary
+python-dotenv
+google-auth
+google-auth-oauthlib
+google-api-python-client
+requests

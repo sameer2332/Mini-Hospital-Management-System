@@ -1,0 +1,13 @@
+<h2>Doctor Dashboard</h2>
+
+<a href="/doctor/create-slot/">Create New Slot</a>
+
+<h3>Your Availability Slots:</h3>
+<ul>
+    {% for s in slots %}
+        <li>
+            {{ s.date }} — {{ s.start_time }} to {{ s.end_time }}
+            {% if s.is_booked %}(Booked){% endif %}
+        </li>
+    {% endfor %}
+</ul>
